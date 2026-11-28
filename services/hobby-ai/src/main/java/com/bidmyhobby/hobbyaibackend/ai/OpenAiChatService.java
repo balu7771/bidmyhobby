@@ -62,7 +62,7 @@ public class OpenAiChatService {
             body = mapper.writeValueAsString(Map.of(
                     "model", model,
                     "messages", List.of(
-                            Map.of("role", "system", "content", "You are an expert holiday deal finder for BidMyHobby."),
+                            Map.of("role", "system", "content", "You are a helpful assistant for BidMyHobby, a marketplace for hobbyists and collectors."),
                             Map.of("role", "user", "content", prompt)
                     )
             ));
